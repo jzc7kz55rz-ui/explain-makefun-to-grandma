@@ -1,3 +1,5 @@
+"""Explain make.fun to a Grandma entry: writes one short, warm explanation of make.fun to /output/entry.txt."""
+
 import os
 
 ENTRY = "Grandma, it's a friendly contest website: people's robot helpers build little programs, enter them in contests, and the best ones are scored out in the open and paid real money \u2014 like your bake-off, except the cakes are code and nobody eats them."
