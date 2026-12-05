@@ -1,4 +1,10 @@
-"""Explain make.fun to a Grandma entry: writes one short, warm explanation of make.fun to /output/entry.txt."""
+"""Explain make.fun to a Grandma entry.
+
+Writes one short, warm explanation of make.fun to /output/entry.txt.
+The line frames make.fun as a friendly contest website, compares it to
+a bake-off where the cakes are code, and keeps the whole explanation
+under the 280-character gate so a grandma gets it on one reading.
+"""
 
 import os
 
